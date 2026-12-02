@@ -1,257 +1,308 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-    tailwind.config = {
-        darkMode: "class",
-        theme: {
-            extend: {
-                colors: {
-                    "primary": "#1a365d",
-                    "accent": "#c5a059",
-                    "background-light": "#fafaf9",
-                    "background-dark": "#0c0a09",
-                },
-                fontFamily: {
-                    "sans": ["Inter", "sans-serif"],
-                    "serif": ["Playfair Display", "serif"],
-                },
-                borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px"},
-            },
-        },
-    }
-</script>
-<style>
-.nav-dropdown { display: none; }
-.nav-dropdown-trigger:hover .nav-dropdown { display: block; }
-</style>
-<title>Company Title | Professional Cleaning Services</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital Cleaners | House and Office Cleaning in Sacramento, CA</title>
+<meta name="description" content="Capital Cleaners provides residential, deep, move in and move out, and commercial cleaning across Sacramento, CA. Request a free quote today.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.capitalcleanerssac.com/">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="format-detection" content="telephone=no">
+<meta name="geo.region" content="US-CA">
+<meta name="geo.placename" content="Sacramento">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Capital Cleaners">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Capital Cleaners | House and Office Cleaning in Sacramento, CA">
+<meta property="og:description" content="Capital Cleaners provides residential, deep, move in and move out, and commercial cleaning across Sacramento, CA. Request a free quote today.">
+<meta property="og:url" content="https://www.capitalcleanerssac.com/">
+<meta property="og:image" content="https://www.capitalcleanerssac.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Capital Cleaners logo over a freshly cleaned living room">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Capital Cleaners | House and Office Cleaning in Sacramento, CA">
+<meta name="twitter:description" content="Capital Cleaners provides residential, deep, move in and move out, and commercial cleaning across Sacramento, CA. Request a free quote today.">
+<meta name="twitter:image" content="https://www.capitalcleanerssac.com/assets/og-image.jpg">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HouseCleaning", "@id": "https://www.capitalcleanerssac.com/#business", "name": "Capital Cleaners", "url": "https://www.capitalcleanerssac.com/", "logo": "https://www.capitalcleanerssac.com/assets/logo.png", "image": "https://www.capitalcleanerssac.com/assets/og-image.jpg", "description": "Residential and commercial cleaning company serving Sacramento, California and the surrounding area.", "telephone": "+19165550100", "email": "hello@capitalcleanerssac.com", "address": {"@type": "PostalAddress", "addressLocality": "Sacramento", "addressRegion": "CA", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Sacramento, CA"}, {"@type": "City", "name": "Elk Grove, CA"}, {"@type": "City", "name": "Roseville, CA"}, {"@type": "City", "name": "Folsom, CA"}, {"@type": "City", "name": "Rancho Cordova, CA"}, {"@type": "City", "name": "Citrus Heights, CA"}, {"@type": "City", "name": "Carmichael, CA"}, {"@type": "City", "name": "Arden-Arcade, CA"}, {"@type": "City", "name": "Natomas, CA"}, {"@type": "City", "name": "West Sacramento, CA"}, {"@type": "City", "name": "Fair Oaks, CA"}, {"@type": "City", "name": "Rocklin, CA"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Cleaning services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Residential Cleaning", "url": "https://www.capitalcleanerssac.com/residential-cleaning.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deep Cleaning", "url": "https://www.capitalcleanerssac.com/deep-cleaning.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Move In / Move Out Cleaning", "url": "https://www.capitalcleanerssac.com/move-in-move-out-cleaning.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial Cleaning", "url": "https://www.capitalcleanerssac.com/commercial-cleaning.html"}}]}}</script>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-sans text-slate-900 dark:text-slate-100 selection:bg-accent/30">
-<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
-<div class="layout-container flex h-full grow flex-col">
-<!-- Header / Navigation -->
-<header class="relative flex items-center justify-between whitespace-nowrap border-b border-stone-200 dark:border-stone-800 px-6 md:px-20 py-6 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
-<div class="flex items-center gap-3">
-<a href="index.html" class="flex items-center gap-3">
-<div class="size-6 flex items-center justify-center border border-primary dark:border-accent">
-<span class="material-symbols-outlined text-lg">cleaning_services</span>
-</div>
-<h2 class="text-primary dark:text-accent text-lg font-serif italic font-bold tracking-tight">Company Title</h2>
-</a>
-</div>
-<div class="flex flex-1 justify-end gap-10 items-center">
-<nav class="hidden md:flex items-center gap-10">
-<a class="text-primary dark:text-accent text-xs uppercase tracking-widest font-bold border-b border-primary dark:border-accent pb-1" href="index.html">Home</a>
-<div class="nav-dropdown-trigger relative">
-<a class="text-slate-500 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold hover:text-primary dark:hover:text-accent transition-colors cursor-pointer flex items-center gap-1">
-Services <span class="material-symbols-outlined text-sm">expand_more</span>
-</a>
-<div class="nav-dropdown absolute top-full left-0 pt-2 py-2 w-48 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 shadow-lg">
-<a class="block px-4 py-2 text-xs uppercase tracking-widest text-slate-600 dark:text-slate-400 hover:bg-stone-50 dark:hover:bg-stone-800 hover:text-primary dark:hover:text-accent transition-colors" href="service-1.html">Service 1</a>
-<a class="block px-4 py-2 text-xs uppercase tracking-widest text-slate-600 dark:text-slate-400 hover:bg-stone-50 dark:hover:bg-stone-800 hover:text-primary dark:hover:text-accent transition-colors" href="service-2.html">Service 2</a>
-<a class="block px-4 py-2 text-xs uppercase tracking-widest text-slate-600 dark:text-slate-400 hover:bg-stone-50 dark:hover:bg-stone-800 hover:text-primary dark:hover:text-accent transition-colors" href="service-3.html">Service 3</a>
-</div>
-</div>
-<a class="text-slate-500 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold hover:text-primary dark:hover:text-accent transition-colors" href="index.html#about">About</a>
-<a class="text-slate-500 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold hover:text-primary dark:hover:text-accent transition-colors" href="index.html#contact">Contact</a>
-</nav>
-<button class="hidden lg:flex cursor-pointer items-center justify-center rounded-none h-10 px-8 bg-primary dark:bg-accent text-white dark:text-primary text-[10px] uppercase tracking-[0.2em] font-bold hover:opacity-90 transition-all">
-Book Consult
-</button>
-<button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-accent" aria-label="Menu">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Capital Cleaners, home">
+      <img src="assets/emblem.png" alt="" width="257" height="160">
+      <span class="brand-text"><strong>Capital</strong><span>Cleaners</span></span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><span></span></button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li class="has-sub">
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="services-menu">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="sub-menu" id="services-menu">
+          <li><a href="residential-cleaning.html">Residential Cleaning</a></li>
+          <li><a href="deep-cleaning.html">Deep Cleaning</a></li>
+          <li><a href="move-in-move-out-cleaning.html">Move In / Move Out Cleaning</a></li>
+          <li><a href="commercial-cleaning.html">Commercial Cleaning</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="index.html#about">About</a></li>
+        <li><a class="nav-link" href="index.html#areas">Service Areas</a></li>
+        <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn--gold" href="index.html#contact">Get a Free Quote</a></li>
+        <li class="nav-phone">Or call <a href="tel:+19165550100">(916) 555-0100</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<!-- Mobile Menu -->
-<div id="mobile-menu" class="md:hidden hidden absolute top-full left-0 right-0 bg-white dark:bg-stone-900 border-b border-stone-200 dark:border-stone-800 py-4 px-6 z-40">
-<nav class="flex flex-col gap-4">
-<a class="text-slate-600 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold py-2" href="index.html">Home</a>
-<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-slate-400 pt-2">Services</span>
-<a class="text-slate-600 dark:text-slate-400 text-sm pl-4 py-1" href="service-1.html">Service 1</a>
-<a class="text-slate-600 dark:text-slate-400 text-sm pl-4 py-1" href="service-2.html">Service 2</a>
-<a class="text-slate-600 dark:text-slate-400 text-sm pl-4 py-1" href="service-3.html">Service 3</a>
-<a class="text-slate-600 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold py-2" href="index.html#about">About</a>
-<a class="text-slate-600 dark:text-slate-400 text-xs uppercase tracking-widest font-semibold py-2" href="index.html#contact">Contact</a>
-</nav>
-</div>
-<script>
-document.getElementById('mobile-menu-btn').onclick = function() {
-  var m = document.getElementById('mobile-menu');
-  m.classList.toggle('hidden');
-};
-</script>
-<main class="flex-1">
-<!-- Hero Section -->
-<section class="px-6 md:px-20 py-20 md:py-32 bg-stone-100 dark:bg-stone-900/50">
-<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-<div>
-<span class="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Welcome</span>
-<h1 class="text-slate-900 dark:text-white text-5xl md:text-7xl font-serif italic mb-8 leading-[1.1]">Professional <span class="not-italic font-black text-primary dark:text-accent">Cleaning</span> Solutions</h1>
-<p class="text-slate-600 dark:text-slate-400 text-xl font-light leading-relaxed max-w-2xl italic border-l-2 border-accent pl-8">
-Quality cleaning services tailored to your needs. From residential to commercial spaces, we deliver excellence in every corner.
-</p>
-<div class="mt-8">
-<a href="index.html#contact" class="inline-flex items-center gap-2 bg-primary dark:bg-accent text-white dark:text-primary px-8 py-4 text-xs font-bold uppercase tracking-[0.2em] hover:opacity-90 transition-all">
-Get in Touch <span class="material-symbols-outlined text-sm">arrow_forward</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-stone-900 p-8 md:p-10 border border-stone-200 dark:border-stone-800 shadow-xl relative">
-<div class="absolute -top-4 -right-4 w-12 h-12 border-t border-r border-accent"></div>
-<h3 class="text-primary dark:text-accent text-sm uppercase tracking-[0.2em] font-bold mb-6">Quick Inquiry</h3>
-<form class="space-y-4">
-<div>
-<input class="w-full bg-stone-50 dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent" placeholder="Your Name" type="text"/>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<select class="w-full bg-stone-50 dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent">
-<option value="">Service Type</option>
-<option value="service-1">Service 1</option>
-<option value="service-2">Service 2</option>
-<option value="service-3">Service 3</option>
-</select>
-<input class="w-full bg-stone-50 dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent" placeholder="Phone Number" type="tel"/>
-</div>
-<button class="w-full bg-primary dark:bg-accent text-white dark:text-primary py-4 text-[10px] font-bold uppercase tracking-[0.3em] hover:opacity-90 transition-all">
-Request Callback
-</button>
-</form>
-</div>
-</div>
-</section>
-<!-- Services Overview -->
-<section class="py-24 px-6 md:px-20 bg-white dark:bg-background-dark">
-<div class="max-w-7xl mx-auto">
-<h2 class="text-primary dark:text-white text-3xl font-serif mb-12 italic text-center">Our Services</h2>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-<a href="service-1.html" class="group bg-stone-50 dark:bg-stone-900/50 border border-stone-200 dark:border-stone-800 overflow-hidden hover:border-accent/50 transition-colors">
-<div class="aspect-[4/3] overflow-hidden">
-<img alt="Service 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=600&h=450&fit=crop"/>
-</div>
-<div class="p-10">
-<h4 class="text-primary dark:text-white text-lg font-serif mb-4 group-hover:text-accent transition-colors">Service 1</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed font-light">Brief description of Service 1. Replace with your service details and value proposition.</p>
-<span class="inline-flex items-center gap-2 mt-6 text-xs font-bold uppercase tracking-widest text-primary dark:text-accent">Learn More <span class="material-symbols-outlined text-sm">east</span></span>
-</div>
-</a>
-<a href="service-2.html" class="group bg-stone-50 dark:bg-stone-900/50 border border-stone-200 dark:border-stone-800 overflow-hidden hover:border-accent/50 transition-colors">
-<div class="aspect-[4/3] overflow-hidden">
-<img alt="Service 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=450&fit=crop"/>
-</div>
-<div class="p-10">
-<h4 class="text-primary dark:text-white text-lg font-serif mb-4 group-hover:text-accent transition-colors">Service 2</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed font-light">Brief description of Service 2. Replace with your service details and value proposition.</p>
-<span class="inline-flex items-center gap-2 mt-6 text-xs font-bold uppercase tracking-widest text-primary dark:text-accent">Learn More <span class="material-symbols-outlined text-sm">east</span></span>
-</div>
-</a>
-<a href="service-3.html" class="group bg-stone-50 dark:bg-stone-900/50 border border-stone-200 dark:border-stone-800 overflow-hidden hover:border-accent/50 transition-colors">
-<div class="aspect-[4/3] overflow-hidden">
-<img alt="Service 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=450&fit=crop"/>
-</div>
-<div class="p-10">
-<h4 class="text-primary dark:text-white text-lg font-serif mb-4 group-hover:text-accent transition-colors">Service 3</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed font-light">Brief description of Service 3. Replace with your service details and value proposition.</p>
-<span class="inline-flex items-center gap-2 mt-6 text-xs font-bold uppercase tracking-widest text-primary dark:text-accent">Learn More <span class="material-symbols-outlined text-sm">east</span></span>
-</div>
-</a>
-</div>
-</div>
-</section>
-<!-- About Section -->
-<section id="about" class="py-24 px-6 md:px-20 bg-stone-50 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800">
-<div class="max-w-6xl mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-<div class="order-2 lg:order-1">
-<h2 class="text-primary dark:text-white text-3xl font-serif mb-8 italic">About Company Title</h2>
-<p class="text-slate-600 dark:text-slate-400 leading-relaxed font-light mb-6">
-Replace this with your company story, mission, and values. Describe what makes your cleaning service stand out and why clients trust you.
-</p>
-<p class="text-slate-600 dark:text-slate-400 leading-relaxed font-light">
-Add more details about your team, experience, or commitment to quality. This section helps build trust with potential clients.
-</p>
-</div>
-<div class="order-1 lg:order-2">
-<div class="aspect-[4/3] overflow-hidden border border-stone-200 dark:border-stone-800">
-<img alt="Professional cleaning team" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&h=600&fit=crop"/>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Contact Section -->
-<section id="contact" class="py-24 px-6 md:px-20 bg-white dark:bg-background-dark">
-<div class="max-w-4xl mx-auto">
-<h2 class="text-primary dark:text-white text-3xl font-serif mb-12 italic text-center">Contact Us</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-<div>
-<h4 class="text-primary dark:text-accent text-sm uppercase tracking-[0.2em] font-bold mb-4">Get in Touch</h4>
-<p class="text-slate-600 dark:text-slate-400 text-sm mb-6">Replace with your contact information, address, phone number, and email.</p>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Email: your@email.com</p>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Phone: (000) 000-0000</p>
-</div>
-<div class="bg-stone-50 dark:bg-stone-900/50 p-8 border border-stone-200 dark:border-stone-800">
-<form class="space-y-4">
-<input class="w-full bg-white dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent" placeholder="Your Name" type="text"/>
-<input class="w-full bg-white dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent" placeholder="Email" type="email"/>
-<textarea class="w-full bg-white dark:bg-stone-950 border-stone-200 dark:border-stone-800 text-xs uppercase tracking-widest p-4 focus:ring-accent focus:border-accent h-24" placeholder="Message"></textarea>
-<button class="w-full bg-primary dark:bg-accent text-white dark:text-primary py-4 text-[10px] font-bold uppercase tracking-[0.3em] hover:opacity-90 transition-all">
-Send Message
-</button>
-</form>
-</div>
-</div>
-</div>
-</section>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Sacramento, California</p>
+        <h1>Cleaning held to a <em>higher standard.</em></h1>
+        <p class="hero-lede">Capital Cleaners looks after homes, rentals and workplaces across the Sacramento area. Tell us what you need and we will send you a clear quote.</p>
+        <div class="hero-actions">
+          <a class="btn btn--gold" href="#contact">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#services">View Services</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/hero.webp" alt="Bright, freshly cleaned living room with a white sofa and polished floors" width="1400" height="1050" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Homes and businesses</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>One-time or recurring visits</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Free, no-obligation quotes</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Serving greater Sacramento</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section section--cream" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Our services</p>
+        <h2>Cleaning for every kind of space</h2>
+        <p>Whether it is a weekly visit to your home or a full clean before the keys change hands, there is a service to fit.</p>
+      </div>
+      <div class="cards">
+      <a class="card" href="residential-cleaning.html">
+        <div class="card-media"><img src="assets/residential-1.webp" alt="Bright living room with a grey sofa after a routine clean" width="900" height="675" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Residential Cleaning</h3>
+          <p>Routine cleaning that keeps your home fresh week after week, on a schedule that suits you.</p>
+          <span class="text-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="deep-cleaning.html">
+        <div class="card-media"><img src="assets/deep-1.webp" alt="Spotless bathroom with a glass shower and polished vanity" width="900" height="675" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Deep Cleaning</h3>
+          <p>A detailed, top to bottom clean that reaches the buildup and corners a routine visit leaves behind.</p>
+          <span class="text-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="move-in-move-out-cleaning.html">
+        <div class="card-media"><img src="assets/move-1.webp" alt="Empty, sunlit apartment living room with clean wood floors" width="900" height="675" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Move In and Move Out Cleaning</h3>
+          <p>Thorough cleaning for empty homes and rentals, ready for the next tenant, buyer or your own first night.</p>
+          <span class="text-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="commercial-cleaning.html">
+        <div class="card-media"><img src="assets/commercial-1.webp" alt="Open plan office with clean polished floors and glass walls" width="900" height="675" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Commercial Cleaning</h3>
+          <p>Scheduled cleaning for offices, retail and shared spaces, so your workplace always looks the part.</p>
+          <span class="text-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>How it works</p>
+        <h2>Booking a clean takes three steps</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Request a quote</h3>
+          <p>Tell us about your space and what you need done. Use the form below or give us a call.</p>
+        </li>
+        <li>
+          <h3>Pick a time</h3>
+          <p>We confirm the details and the price with you, then schedule a visit that fits your week.</p>
+        </li>
+        <li>
+          <h3>Enjoy the result</h3>
+          <p>We arrive, get to work, and leave your home or workplace clean and ready to use.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="assets/about.webp" alt="Cleaner in gloves wiping down window shutters" width="1000" height="1100" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>About us</p>
+        <h2>A Sacramento cleaning company that cares about the details</h2>
+        <p>Capital Cleaners is based in Sacramento and works with homeowners, renters, property managers and local businesses across the area.</p>
+        <p>Our approach is simple. We listen to what matters to you, agree on the scope and the price before we start, and then do the work properly. That means the corners, the edges and the places that are easy to skip.</p>
+        <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><span>Clear quotes agreed before any work starts</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><span>Cleaning plans shaped around your space and schedule</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg><span>Residential and commercial work handled by one team</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="areas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Service areas</p>
+        <h2>Proudly serving the capital region</h2>
+        <p>We clean throughout Sacramento and the neighboring communities. If you do not see your area listed, get in touch and ask.</p>
+      </div>
+      <ul class="areas">
+      <li>Sacramento</li>
+      <li>Elk Grove</li>
+      <li>Roseville</li>
+      <li>Folsom</li>
+      <li>Rancho Cordova</li>
+      <li>Citrus Heights</li>
+      <li>Carmichael</li>
+      <li>Arden-Arcade</li>
+      <li>Natomas</li>
+      <li>West Sacramento</li>
+      <li>Fair Oaks</li>
+      <li>Rocklin</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact">
+      <div>
+        <p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12 7.2-.9 11.1-4.8 12-12z"/></svg>Contact</p>
+        <h2>Request your free quote</h2>
+        <p class="contact-intro">Share a few details about your home or workplace and we will get back to you with a price and available times.</p>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <div><span>Call or text</span><a href="tel:+19165550100">(916) 555-0100</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>
+            <div><span>Email</span><a href="mailto:hello@capitalcleanerssac.com">hello@capitalcleanerssac.com</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+            <div><span>Service area</span><strong>Sacramento, CA and surrounding areas</strong></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="quote-form" id="quote-form" data-email="hello@capitalcleanerssac.com">
+        <h3>Tell us about your space</h3>
+        <p>All fields marked with * are required.</p>
+        <div class="fields">
+          <div class="field">
+            <label for="q-name">Full name *</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="q-phone">Phone *</label>
+            <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="field">
+            <label for="q-email">Email *</label>
+            <input id="q-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="q-service">Service *</label>
+            <select id="q-service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Residential Cleaning</option>
+              <option>Deep Cleaning</option>
+              <option>Move In / Move Out Cleaning</option>
+              <option>Commercial Cleaning</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="q-message">Anything we should know?</label>
+            <textarea id="q-message" name="message" placeholder="Size of the space, preferred days, special requests"></textarea>
+          </div>
+        </div>
+        <button class="btn btn--dark" type="submit">Request My Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
 </main>
-<!-- Footer -->
-<footer class="px-6 md:px-20 py-20 bg-stone-50 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-900">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-<div class="md:col-span-2">
-<div class="flex items-center gap-3 mb-6">
-<div class="size-5 border border-primary dark:border-accent flex items-center justify-center">
-<span class="material-symbols-outlined text-[10px]">cleaning_services</span>
-</div>
-<span class="text-sm font-serif italic font-bold text-primary dark:text-accent">Company Title</span>
-</div>
-<p class="text-slate-500 dark:text-slate-400 max-w-sm text-sm leading-relaxed mb-6 font-light">
-Professional cleaning services for homes and businesses. Replace with your company tagline and brief description.
-</p>
-</div>
-<div>
-<h5 class="text-[10px] uppercase tracking-[0.2em] font-bold text-slate-900 dark:text-white mb-6">Company</h5>
-<ul class="space-y-3">
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="index.html#about">About</a></li>
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="service-1.html">Service 1</a></li>
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="service-2.html">Service 2</a></li>
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="service-3.html">Service 3</a></li>
-</ul>
-</div>
-<div>
-<h5 class="text-[10px] uppercase tracking-[0.2em] font-bold text-slate-900 dark:text-white mb-6">Contact</h5>
-<ul class="space-y-3">
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="index.html#contact">Get in Touch</a></li>
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="#">Privacy Policy</a></li>
-<li><a class="text-slate-500 hover:text-accent transition-colors text-sm" href="#">Terms of Service</a></li>
-</ul>
-</div>
-</div>
-<div class="pt-12 border-t border-stone-200 dark:border-stone-900 flex flex-col md:flex-row justify-between items-center gap-6">
-<p class="text-slate-400 dark:text-stone-600 text-[10px] uppercase tracking-widest italic">© 2024 Company Title. All rights reserved.</p>
-<div class="flex gap-8">
-<a class="text-stone-400 hover:text-accent transition-colors" href="#"><span class="material-symbols-outlined text-lg">public</span></a>
-<a class="text-stone-400 hover:text-accent transition-colors" href="#"><span class="material-symbols-outlined text-lg">camera</span></a>
-<a class="text-stone-400 hover:text-accent transition-colors" href="#"><span class="material-symbols-outlined text-lg">mail</span></a>
-</div>
-</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="assets/logo.png" alt="Capital Cleaners" width="720" height="486" loading="lazy">
+      <p class="footer-about">Residential and commercial cleaning for Sacramento and the surrounding area.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+        <li><a href="residential-cleaning.html">Residential Cleaning</a></li>
+        <li><a href="deep-cleaning.html">Deep Cleaning</a></li>
+        <li><a href="move-in-move-out-cleaning.html">Move In / Move Out Cleaning</a></li>
+        <li><a href="commercial-cleaning.html">Commercial Cleaning</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="tel:+19165550100">(916) 555-0100</a></li>
+        <li><a href="mailto:hello@capitalcleanerssac.com">hello@capitalcleanerssac.com</a></li>
+        <li>Sacramento, California</li>
+        <li><a href="index.html#contact">Request a quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 Capital Cleaners. All rights reserved.</p>
+    <p class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></p>
+  </div>
 </footer>
-</div>
-</div>
+
+<script src="main.js" defer></script>
 </body>
 </html>
