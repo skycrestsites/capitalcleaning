@@ -39,43 +39,4 @@
   });
 
   desktop.addEventListener('change', function () { setMenu(false); setSub(false); });
-
-  // Quote form. Add data-endpoint="https://..." to the <form> to post to a form
-  // service (Formspree and similar). Without it, the request opens as an email.
-  var form = document.getElementById('quote-form');
-  if (!form) return;
-  var status = form.querySelector('.form-status');
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var data = new FormData(form);
-    var endpoint = form.dataset.endpoint;
-
-    if (endpoint) {
-      status.textContent = 'Sending your request...';
-      fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
-        .then(function (res) {
-          if (!res.ok) throw new Error('Request failed');
-          form.reset();
-          status.textContent = 'Thank you. Your request is in and we will be in touch shortly.';
-        })
-        .catch(function () {
-          status.textContent = 'Something went wrong sending the form. Please call or email us instead.';
-        });
-      return;
-    }
-
-    var lines = [
-      'Name: ' + data.get('name'),
-      'Phone: ' + data.get('phone'),
-      'Email: ' + data.get('email'),
-      'Service: ' + data.get('service'),
-      '',
-      data.get('message') || ''
-    ];
-    window.location.href = 'mailto:' + form.dataset.email +
-      '?subject=' + encodeURIComponent('Quote request: ' + data.get('service')) +
-      '&body=' + encodeURIComponent(lines.join('\n'));
-    status.textContent = 'Your email app should open with the request ready to send.';
-  });
 })();
